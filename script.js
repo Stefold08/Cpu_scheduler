@@ -24,7 +24,7 @@ function start(){
 
     let newTBodyEl = document.createElement('tbody');
 
-    for(i = 0; i < p.length; i++){
+    for(i = 0; i < p.length; i++){//ciclo per scorrere l'array;
         const trEl = newTBodyEl.insertRow();
         //inserisce una riga dentro la tabella;
         let tdEl = trEl.insertCell();
