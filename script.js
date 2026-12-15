@@ -17,6 +17,12 @@ function reset(){
 
 function start(){
     document.getElementById("idTime").innerHTML = "Tempo iniziale: " + t;
+
+    let tableEl = document.getElementById("idTable");
+
+    let oldTBodyEl = tableEl.getElementsByTagName('tbody')[0];
+
+    let newTBodyEl = document.getElementById('tbody');
 }
 
 function step(){
