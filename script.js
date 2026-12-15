@@ -23,6 +23,17 @@ function start(){
     let oldTBodyEl = tableEl.getElementsByTagName('tbody')[0];
 
     let newTBodyEl = document.createElement('tbody');
+
+    for(i = 0; i < p.length; i++){
+        const trEl = newTBodyEl.insertRow();
+        //inserisce una riga dentro la tabella;
+        let tdEl = trEl.insertCell();
+        tdEl.appendChild(document.createTextNode(p[i]));
+        tdEl = trEl.insertCell();
+        tdEl.appendChild(document.createElement(at[i]));
+        tdEl = trEl.insertCell();
+        tdEl.appendChild(document.createElement(bt[i]));
+    }
 }
 
 function step(){
