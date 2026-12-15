@@ -7,7 +7,7 @@ let op = [];
 let idfirst;
 let tottime;
 
-let t
+let t = 0;
 
 
 function reset(){
@@ -22,7 +22,7 @@ function start(){
 
     let oldTBodyEl = tableEl.getElementsByTagName('tbody')[0];
 
-    let newTBodyEl = document.getElementById('tbody');
+    let newTBodyEl = document.createElement('tbody');
 }
 
 function step(){
