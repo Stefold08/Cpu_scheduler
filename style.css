@@ -11,9 +11,35 @@
   margin: 5px;
 }
 
+.btn_agg{
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
 .btn:hover {
   background-color: #1d4ed8;
   transform: scale(1.20);
+}
+
+.btn_agg:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.btn_agg:active {
+  transform: scale(0.90);
+}
+
+.btn_agg:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
 }
 
 .btn:focus-visible {

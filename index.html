@@ -25,6 +25,13 @@
   </table>
 </div>
 <div>
+  <input type="text" id="inP" placeholder="Process (es. P4)">
+  <input type="number" id="inAt" placeholder="Arrival Time" min="0">
+  <input type="number" id="inBt" placeholder="Burst Time" min="1">
+  <button class="btn_agg" onclick="addProcess()">Aggiungi Processo</button>
+</div>
+
+<div>
 <button class="btn" id="idReset" onclick="reset()"> Reset </button>
 <button class="btn" id="idStart" onclick="start()"> Start
 </button>
