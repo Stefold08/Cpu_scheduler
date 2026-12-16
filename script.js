@@ -16,6 +16,7 @@ function reset(){
 }
 
 function start(){
+    t = 0;
     document.getElementById("idTime").innerHTML = "Tempo iniziale: " + t;
 
     let tableEl = document.getElementById("idTable");
