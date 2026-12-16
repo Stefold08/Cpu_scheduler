@@ -10,6 +10,26 @@ let tottime;
 let t = 0;
 
 
+function addProcess(){
+    let inP = document.getElementById("inP").value.trim();
+    let inAt = parseInt(document.getElementById("inAt").value);
+    let inBt = parseInt(document.getElementById("inBt").value);
+
+    if(inP == "" || isNaN(inAt) || isNaN(inBt) || inAt < 0 || inBt <= 0){
+        alert("Inserisci valori validi (AT >= 0, BT > 0)");
+        return;
+    }
+
+    p.push(inP);
+    at.push(inAt);
+    bt.push(inBt);
+
+    document.getElementById("inP").value = "";
+    document.getElementById("inAt").value = "";
+    document.getElementById("inBt").value = "";
+    start();
+}
+
 function reset(){
     t = 0;
     document.getElementById("idTime").innerHTML = "Tempo: " + t;
